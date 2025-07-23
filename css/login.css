@@ -1,0 +1,73 @@
+ body {
+      margin: 0;
+      padding: 0;
+background-image: url(https://t4.ftcdn.net/jpg/08/60/82/77/360_F_860827755_4T0mgf7m7qUnJC7OqPo9EDsia2yIRFdr.jpg);
+ background-repeat: no-repeat;
+  background-size: cover;                  
+      background-position: center;                        
+      height: 90vh;                   
+      margin: 0;
+
+      font-family: Arial, sans-serif;
+      display: flex;
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-box {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .login-box h2 {
+      margin-bottom: 20px;
+      color: #c2185b;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .text1 {
+      width: 100%;
+      padding: 12px;
+      background-color: #c2185b;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition:background-0.3s ease;
+    }
+
+   
+
+    .login-box p {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .login-box a {
+      color: #c2185b;
+      text-decoration: none;
+    }
+
+    .login-box a:hover {
+      text-decoration: underline;
+    }
+    .login{
+           color: white;
+           font-size: 20px;
+    }
